@@ -2,12 +2,11 @@ from fastapi import FastAPI
 
 app = FastAPI()
 
-@app.get('/')   
+@app.get('/')
 def index():
-    return {"data": {"name ": "Ian"}}
-
+    return {'data' : { 'name' : 'Ian'}}
 
 
 @app.get('/about')
 def about():
-    return {"data": "This is the about page."}
+    return {'data': 'about page'}
